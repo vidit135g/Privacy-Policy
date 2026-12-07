@@ -1,0 +1,218 @@
+<title>Ebb Privacy Policy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap">
+<style>
+  /* Single column, 62ch measure, sectioned by rule rather than by card —
+     a policy is read, not scanned, so only the summary gets a panel. */
+  :root {
+    --paper: #FAF9F7;
+    --surface: #FFFFFF;
+    --ink: #1A1611;
+    --ink-soft: #5C5346;
+    --muted: #8A7B63;
+    --rule: #E8E4DC;
+    --accent: #C4631F;
+    --accent-bg: #FDF0E4;
+    --night: #1A1611;
+    --on-night: #FAF9F7;
+    --on-night-muted: #A99F8D;
+    --serif: 'Instrument Serif', Georgia, 'Times New Roman', serif;
+    --sans: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --paper: #131110;
+      --surface: #1D1A17;
+      --ink: #F4F2EE;
+      --ink-soft: #C4BCAE;
+      --muted: #938B7E;
+      --rule: #2E2A25;
+      --accent: #F2A765;
+      --accent-bg: #2A1F15;
+      --night: #0C0B0A;
+      --on-night: #F4F2EE;
+      --on-night-muted: #938B7E;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --paper: #131110;
+    --surface: #1D1A17;
+    --ink: #F4F2EE;
+    --ink-soft: #C4BCAE;
+    --muted: #938B7E;
+    --rule: #2E2A25;
+    --accent: #F2A765;
+    --accent-bg: #2A1F15;
+    --night: #0C0B0A;
+    --on-night: #F4F2EE;
+    --on-night-muted: #938B7E;
+    color-scheme: dark;
+  }
+
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 16px;
+    line-height: 1.68;
+    padding-inline: 20px;
+  }
+  .wrap { max-width: 660px; margin-inline: auto; padding-block: 56px 72px; }
+
+  .mark { display: flex; align-items: center; gap: 13px; margin-bottom: 30px; }
+  .mark svg { flex-shrink: 0; }
+  .mark-name { font-family: var(--serif); font-size: 25px; line-height: 1; }
+  .mark-sub {
+    font-size: 11px; font-weight: 700; letter-spacing: 0.14em;
+    text-transform: uppercase; color: var(--muted); margin-top: 3px;
+  }
+
+  h1 {
+    font-family: var(--serif); font-weight: 400;
+    font-size: clamp(38px, 8vw, 52px); line-height: 1.06;
+    margin: 0 0 14px; text-wrap: balance;
+  }
+  .dateline { font-size: 13.5px; color: var(--muted); margin: 0 0 34px; }
+
+  .summary {
+    background: var(--night); color: var(--on-night);
+    border-radius: 20px; padding: 26px 28px; margin-bottom: 42px;
+  }
+  .summary p { margin: 0 0 12px; font-size: 16.5px; line-height: 1.62; }
+  .summary p:last-child { margin-bottom: 0; color: var(--on-night-muted); font-size: 14.5px; }
+  .summary strong { font-weight: 700; }
+
+  h2 {
+    font-family: var(--serif); font-weight: 400; font-size: 29px;
+    line-height: 1.18; margin: 44px 0 12px;
+    padding-top: 26px; border-top: 1px solid var(--rule);
+  }
+  h2:first-of-type { border-top: none; padding-top: 0; }
+  h3 { font-size: 15px; font-weight: 700; margin: 26px 0 8px; }
+
+  p, li { color: var(--ink-soft); }
+  p { margin: 0 0 15px; }
+  ul { margin: 0 0 15px; padding-left: 22px; }
+  li { margin-bottom: 9px; }
+  li::marker { color: var(--muted); }
+  strong { color: var(--ink); font-weight: 700; }
+
+  code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 0.87em; background: var(--accent-bg); color: var(--accent);
+    padding: 2px 7px; border-radius: 6px; overflow-wrap: anywhere;
+  }
+  a { color: var(--accent); }
+  a:hover { color: var(--ink); }
+
+  .contact {
+    background: var(--surface); border: 1px solid var(--rule);
+    border-radius: 18px; padding: 22px 24px; margin-top: 18px;
+  }
+  .contact .label {
+    font-size: 11px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--muted); margin-bottom: 7px;
+  }
+  .contact .addr {
+    font-size: 17px; font-weight: 500; user-select: all;
+    overflow-wrap: anywhere;
+  }
+
+  footer {
+    margin-top: 52px; padding-top: 24px; border-top: 1px solid var(--rule);
+    font-size: 13px; color: var(--muted);
+  }
+</style>
+
+<div class="wrap">
+
+  <div class="mark">
+    <svg width="46" height="46" viewBox="0 0 48 48" role="img" aria-label="Ebb">
+      <rect width="48" height="48" rx="11" fill="#1A1611"></rect>
+      <path d="M24 9.5 37 17v14L24 38.5 11 31V17z" fill="rgba(255,255,255,0.12)"></path>
+      <path d="M11 25.6c5.6-3.9 8.6 1.9 13 .4 3.7-1.3 7.4-3.6 13-6.4V31l-13 7.5L11 31z" fill="#F98A4E"></path>
+      <path d="M11 25.6c5.6-3.9 8.6 1.9 13 .4 3.7-1.3 7.4-3.6 13-6.4" fill="none" stroke="#FAF9F7" stroke-width="2.1"></path>
+    </svg>
+    <div>
+      <div class="mark-name">Ebb</div>
+      <div class="mark-sub">The Absolute Corporation</div>
+    </div>
+  </div>
+
+  <h1>Privacy Policy</h1>
+  <p class="dateline">Last updated 7 December 2026 &middot; applies to the Ebb Android app, package <code>com.absolute.ebb</code></p>
+
+  <div class="summary">
+    <p><strong>Ebb collects nothing.</strong> There is no account, no sign-up, and no server of ours anywhere. Everything you log stays in the app's private storage on your phone.</p>
+    <p>The one exception is a backup you switch on yourself, which goes from your phone straight into your own Google Drive. We never hold it and cannot read it.</p>
+    <p>Everything below is the long version of those two sentences.</p>
+  </div>
+
+  <h2>What we collect</h2>
+  <p>Nothing. Ebb has no analytics, no advertising, no crash reporting, no tracking pixels and no third-party SDK that gathers data about you. We do not know who installed the app, how often you open it, or anything you have logged in it.</p>
+  <p>We also have no way to find out. There is no Ebb server for the app to talk to.</p>
+
+  <h2>What stays on your phone</h2>
+  <p>Everything you enter lives in a single file in the app's private storage, which no other app on the device can read:</p>
+  <ul>
+    <li>what you track, and the baseline you set for each thing</li>
+    <li>every item you log, with its time</li>
+    <li>symptoms you note, urges you record, and the optional tag you can add to a log saying what was going on</li>
+    <li>your settings, pace and start date</li>
+  </ul>
+  <p>Uninstalling Ebb deletes that file. <strong>Delete and start over</strong> in Settings erases it without uninstalling.</p>
+
+  <h2>Optional backup to your own Google Drive</h2>
+  <p>Backup is off until you turn it on. If you do, Ebb asks you to sign in with Google and requests exactly one permission:</p>
+  <p><code>https://www.googleapis.com/auth/drive.appdata</code></p>
+  <p>That permission reaches a hidden folder in your Drive that this app creates for itself. It cannot see your documents, your photos, or anything else in your Drive, and no other app can open that folder.</p>
+  <ul>
+    <li>Your log goes from your phone to Google directly. It does not pass through us.</li>
+    <li>We hold no copy and have no credentials that could read yours.</li>
+    <li>Google processes it under <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's own privacy policy</a>, as your storage provider.</li>
+    <li>Disconnecting in Settings stops future backups. To remove a backup already made, revoke Ebb at <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">myaccount.google.com/permissions</a>, which deletes the hidden folder with it.</li>
+  </ul>
+  <p>Ebb's use of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>, including its Limited Use requirements.</p>
+
+  <h2>Ebb+ and payments</h2>
+  <p>Ebb+ is an optional subscription. It is sold and billed entirely by Google Play — Ebb has no payment form, never sees your card, and receives nothing back from Google except a yes-or-no answer to “does this device have an active subscription”. That answer is cached in a file on your phone and is kept out of your backup and export on purpose, so a restored log never carries a subscription with it.</p>
+  <p>Your purchase is handled under <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's privacy policy</a>, and you manage or cancel it in Google Play rather than in Ebb. Nothing you have logged is sent to Google as part of a purchase, and paying changes nothing about what Ebb collects, which is still nothing.</p>
+  <p><strong>Nothing in your log is ever behind the paywall.</strong> Everything you track, your curve, your couplings, your triggers and your milestones stay free, and so does exporting the whole log as a file.</p>
+
+  <h2>Exporting your own data</h2>
+  <p>Settings offers an export as a <code>.json</code> file that restores everything, or a <code>.csv</code> for reading. The file is handed to your phone's share sheet and goes wherever you send it. Once it leaves the app it is yours to look after.</p>
+
+  <h2>Permissions</h2>
+  <p>Ebb declares these Android permissions, and no others:</p>
+  <ul>
+    <li><code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code> — for Google sign-in, Drive backup, and checking your Ebb+ status with Google Play.</li>
+    <li><code>POST_NOTIFICATIONS</code> and <code>VIBRATE</code> — only for the optional warning before the hours your own log says are hardest. It is off unless you switch it on.</li>
+    <li><code>RECEIVE_BOOT_COMPLETED</code> — so that a warning you have already scheduled survives a restart. Ebb does nothing else at boot.</li>
+    <li><code>com.android.vending.BILLING</code> — required by Google Play to offer Ebb+.</li>
+  </ul>
+  <p>The typefaces ship inside the app rather than being fetched, so Ebb never loads anything from the web to draw itself. With Drive backup off, the only network traffic Ebb makes is Google Play's own subscription check at launch, which carries nothing about you or your log.</p>
+  <p>Ebb asks for no contacts, no location, no camera, no microphone and no health data.</p>
+
+  <h2>Children</h2>
+  <p>Ebb is not directed at children and we do not knowingly collect anything from anyone, of any age.</p>
+
+  <h2>Health information</h2>
+  <p>What you log in Ebb is sensitive, which is the reason it never leaves your device by default. Ebb is a tracker, not a medical service: it does not diagnose, prescribe or give medical advice, and nothing you enter is reviewed by a person.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If this ever changes, the date at the top changes with it, and a change that affects what leaves your phone will be announced in the app before it takes effect.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy, or about your data:</p>
+  <div class="contact">
+    <div class="label">Developer contact</div>
+    <div class="addr">vidit135g@gmail.com</div>
+  </div>
+
+  <footer>
+    Ebb is published by The Absolute Corporation.
+  </footer>
+
+</div>
